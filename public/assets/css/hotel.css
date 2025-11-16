@@ -1,0 +1,399 @@
+/* ===== ENHANCED CSS FOR HOTEL TRANSFER PAGE ===== */
+
+/* Import Font Awesome for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+/* Global Improvements */
+.team-details {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+.team-details::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(102, 126, 234, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(118, 75, 162, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(16, 185, 129, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Fix container positioning */
+.team-details .container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Header Styling */
+.team-details h4 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+}
+
+.team-details h4::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+    box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+}
+
+/* Title Divider Enhancement */
+.title-divider2 {
+    background: linear-gradient(90deg, transparent, #667eea, #764ba2, transparent);
+    height: 3px;
+    margin: 2.5rem auto;
+    width: 200px;
+    border-radius: 2px;
+    position: relative;
+}
+
+.title-divider2::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background: #667eea;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+}
+
+/* Card Container Enhancements */
+.team-details [class*="col-span"] > div {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: visible;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 20px !important;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.95) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.dark .team-details [class*="col-span"] > div {
+    background: rgba(17, 24, 39, 0.95) !important;
+    border-color: rgba(75, 85, 99, 0.3) !important;
+}
+
+/* Hover Effects for Cards */
+.team-details [class*="col-span"] > div:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(102, 126, 234, 0.15);
+    border-color: rgba(102, 126, 234, 0.3) !important;
+}
+
+/* Add icons to card headers with proper spacing */
+.team-details [class*="col-span"]:nth-child(1) h2::before {
+    content: '\f521'; 
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.75rem;
+    color: #8b5cf6;
+    font-size: 1.2em;
+}
+
+.team-details [class*="col-span"]:nth-child(2) h2::before {
+    content: '\f005'; 
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.75rem;
+    color: #f59e0b;
+    font-size: 1.2em;
+}
+
+.team-details [class*="col-span"]:nth-child(3) h2::before {
+    content: '\f1b9'; 
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.75rem;
+    color: #10b981;
+    font-size: 1.2em;
+}
+
+.team-details [class*="col-span"]:nth-child(4) h2::before {
+    content: '\f0c0'; 
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.75rem;
+    color: #3b82f6;
+    font-size: 1.2em;
+}
+
+/* Price Styling Enhancement */
+.team-details ins {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    font-weight: 800 !important;
+    display: inline-block;
+    text-decoration: none !important;
+}
+
+.team-details ins::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 3px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+    opacity: 0.4;
+}
+
+/* List Items Enhancement - Remove dashes and add proper icons */
+.team-details li {
+    position: relative;
+    padding-left: 2rem;
+    padding-right: 0.5rem;
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+    line-height: 1.6;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Remove text dashes */
+.team-details li:not(:last-child) {
+    text-indent: 0;
+}
+
+/* Remove the manual dashes from text */
+.team-details li:not(:last-child)::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 0.2em;
+    color: #10b981;
+    font-size: 0.9em;
+    width: 1.2em;
+    text-align: center;
+}
+
+.team-details li:hover:not(:last-child) {
+    transform: translateX(8px);
+    color: #667eea !important;
+}
+
+/* Fix button styling in last li */
+.team-details li:last-child {
+    margin-top: 2rem;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.team-details li:last-child::before {
+    display: none;
+}
+
+/* Button Enhancement */
+.team-details li:last-child a {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 1rem 1.5rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.team-details li:last-child a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.team-details li:last-child a:hover::before {
+    left: 100%;
+}
+
+.team-details li:last-child a:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* Popular Badge for Second Card */
+.team-details [class*="col-span"]:nth-child(2) > div::after {
+    content: 'Most wanted';
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    box-shadow: 0 6px 20px rgba(250, 112, 154, 0.4);
+    z-index: 10;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Card Content Padding Fix */
+.team-details .flex-auto {
+    padding: 2.5rem 2rem !important;
+}
+
+/* Description Paragraphs */
+.team-description p {
+    color: #64748b !important;
+    font-weight: 500;
+    line-height: 1.8;
+    margin: 1.2rem 0;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.dark .team-description p {
+    color: #cbd5e1 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .team-details .flex-auto {
+        padding: 2rem 1.5rem !important;
+    }
+    
+    .team-details h4 {
+        font-size: 2.5rem !important;
+        line-height: 1.2;
+    }
+    
+    .team-details li {
+        font-size: 1rem;
+        margin: 0.8rem 0;
+    }
+    
+    .team-details [class*="col-span"] > div:hover {
+        transform: translateY(-8px) scale(1.01);
+    }
+}
+
+@media (max-width: 480px) {
+    .team-details h4 {
+        font-size: 2rem !important;
+    }
+    
+    .team-details .flex-auto {
+        padding: 1.5rem 1rem !important;
+    }
+}
+
+/* Floating Animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+.team-details h4 {
+    /* animation: float 4s ease-in-out infinite; */
+    margin-top: 2rem !important;
+}
+
+/* Grid Container Enhancement */
+.team-details .grid {
+    gap: 2rem !important;
+}
+
+/* Additional Visual Effects - Top Border */
+.team-details [class*="col-span"] > div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 0 0 4px 4px;
+    transition: width 0.3s ease;
+}
+
+.team-details [class*="col-span"] > div:hover::before {
+    width: 100px;
+}
+
+/* Dark mode enhancements */
+.dark .team-details {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+/* Loading Animation */
+.team-details [class*="col-span"] > div {
+    opacity: 0;
+    animation: slideUp 0.8s ease forwards;
+}
+
+.team-details [class*="col-span"]:nth-child(1) > div { animation-delay: 0.1s; }
+.team-details [class*="col-span"]:nth-child(2) > div { animation-delay: 0.3s; }
+.team-details [class*="col-span"]:nth-child(3) > div { animation-delay: 0.5s; }
+.team-details [class*="col-span"]:nth-child(4) > div { animation-delay: 0.7s; }
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fix for Tailwind conflicts */
+.team-details .text-5xl {
+    font-size: 3.5rem !important;
+}
+
+.team-details .rounded-md {
+    border-radius: 20px !important;
+}
+
+/* Ensure proper spacing */
+.team-details .mb-10 {
+    margin-bottom: 2rem !important;
+}
