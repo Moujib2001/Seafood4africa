@@ -9,11 +9,7 @@
 @endsection
 
 @section('content')
-<!-- 
-	Hero Area
-	==============================-->
 <!-- Hero Video Section -->
-
 <section class="hero-video-section position-relative" style="height: 100vh; min-height: 600px; overflow: hidden;">
     <!-- Background Video -->
     <video 
@@ -26,8 +22,8 @@
         <source src="{{asset('assets/video/cérémonie_d-ouverture-l-exposition.mp4')}}" type="video/mp4">
     </video>
     
-    <!-- Dark Overlay for better text readability -->
-    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient( rgba(0, 0, 0, 0.6) 50%); z-index: 2;"></div>
+    <!-- Dark Overlay -->
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)); z-index: 2;"></div>
     
     <!-- Animated Particles Overlay -->
     <div class="particles-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none;">
@@ -48,25 +44,22 @@
                     </h1>
                     
                     <!-- Subtitle -->
-                    <p class="hero-subtitle wow fadeInUp" data-wow-delay="0.5s" style="color: rgba(255,255,255,0.95); font-size: 22px; margin-bottom: 35px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); line-height: 1.6; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    <p class="hero-subtitle wow fadeInUp" data-wow-delay="0.5s" style="color: rgba(255,255,255,0.95); font-size: 22px; margin-bottom: 50px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); line-height: 1.6; max-width: 800px; margin-left: auto; margin-right: auto;">
                         {{ __('DAKHLA - 04 AU 06 FÉVRIER 2026') }}
                     </p>
                     
-                    <!-- Stats Counter -->
-                    <!-- <div class="hero-stats wow fadeInUp" data-wow-delay="0.7s" style="margin-top: 60px; display: flex; gap: 50px; justify-content: center; flex-wrap: wrap;">
-                        <div class="stat-item" style="text-align: center;">
-                            <h3 style="color: #ffffff; font-size: 48px; font-weight: 800; margin-bottom: 5px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">+15</h3>
-                            <p style="color: rgba(255,255,255,0.9); font-size: 16px; margin: 0;">{{ __('messages.conferences') }}</p>
-                        </div>
-                        <div class="stat-item" style="text-align: center;">
-                            <h3 style="color: #ffffff; font-size: 48px; font-weight: 800; margin-bottom: 5px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">+500</h3>
-                            <p style="color: rgba(255,255,255,0.9); font-size: 16px; margin: 0;">{{ __('messages.participants') }}</p>
-                        </div>
-                        <div class="stat-item" style="text-align: center;">
-                            <h3 style="color: #ffffff; font-size: 48px; font-weight: 800; margin-bottom: 5px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">+50</h3>
-                            <p style="color: rgba(255,255,255,0.9); font-size: 16px; margin: 0;">{{ __('messages.exhibitors') }}</p>
-                        </div>
-                    </div> -->
+                    <!-- Simple Hero Buttons -->
+                    <div class="hero-buttons-simple wow fadeInUp" data-wow-delay="0.7s">
+                        <a href="{{route('exhibit')}}" class="hero-btn-simple exhibitor-btn-simple">
+                            <span>{{ __('Exhibitor') }}</span>
+                            <i class="far fa-arrow-right"></i>
+                        </a>
+                        
+                        <a href="{{route('visiteur')}}" class="hero-btn-simple visitor-btn-simple">
+                            <span>{{ __('Visitor') }}</span>
+                            <i class="far fa-arrow-right"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -78,82 +71,50 @@
             <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
     </div>
-    
-    <!-- Video Controls -->
-    <!-- <button id="videoToggle" class="video-control-btn" style="position: absolute; bottom: 30px; right: 30px; z-index: 5; width: 50px; height: 50px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); border: 2px solid rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s ease;">
-        <svg id="playIcon" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" style="display: none;">
-            <path d="M8 5V19L19 12L8 5Z"/>
-        </svg>
-        <svg id="pauseIcon" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-            <path d="M6 4H10V20H6V4Z"/>
-            <path d="M14 4H18V20H14V4Z"/>
-        </svg>
-    </button> -->
 </section>
 
-
-
-<section class="mt-5">
-<div class="container">
-<div class="row g-4">
-<div class="col-lg-6">
-<div class="feature-style1">
-<div class="feature-body">
-<div class="row align-items-center">
-<div class="col-md-auto col-12 position-relative">
-<div class="feature-img">
-<img src="{{asset('assets/img/feature/stand fenip.webp')}}" alt="stand fenip dans le salon halieutique">
-</div>
-<div class="icon-box1">
-<div class="feature-icon">
-<img src="{{asset('assets/img/icon/icon1.webp')}}" width="59px" alt="icon">
-</div>
-</div>
-</div>
-<div class="col">
-<div class="feature-content">
-<h3 class="feature-title">
-<a class="text-inherit" href="{{route('exhibit')}}">{{ __('messages.titlecard1') }}</a>
-</h3>
-<p class="feature-text">{{ __('messages.paracard') }}</p>
-<a href="{{route('exhibit')}}" class="vs-btn style3">{{ __('messages.partbutton1') }}<i class="far fa-arrow-right"></i>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="col-lg-6">
-<div class="feature-style1">
-<div class="feature-body">
-<div class="row align-items-center">
-<div class="col-md-auto col-12 position-relative">
-<div class="feature-img">
-<img src="{{asset('assets/img/feature/forum international de la peche.webp')}}" alt="des exposants au niveau du forum international de la peche">
-</div>
-<div class="icon-box1">
-<div class="feature-icon">
-<img src="{{asset('assets/img/icon/icon2.webp')}}"  width="59px" alt="icon">
-</div>
-</div>
-</div>
-<div class="col">
-<div class="feature-content">
-<h3 class="feature-title">
-<a class="text-inherit" href="{{route('visiteur')}}">{{ __('messages.titlecard2') }}</a>
-</h3>
-<p class="feature-text">{{ __('messages.paracard2') }}</p>
-<a href="{{route('visiteur')}}" class="vs-btn style3">{{ __('messages.partbutton1') }} <i class="far fa-arrow-right"></i>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+<!-- Sponsors Slider Section -->
+<section class="sponsors-slider-section py-5" style="background: #fff; border-top: 1px solid #e9ecef; border-bottom: 1px solid #e9ecef;">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="section-title text-center mb-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <h3 class="sponsors-title" style="font-size: 28px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px;">
+                        {{ __('Our Official Partners') }}
+                    </h3>
+                    <div class="sec-line" style="width: 80px; height: 3px; background: linear-gradient(90deg, #00a8e8 0%, #0077b6 100%); margin: 0 auto; border-radius: 2px;"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sponsors Slider -->
+        <div class="sponsors-slider wow fadeInUp" data-wow-delay="0.5s">
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor1.png')}}" alt="Sponsor 1">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor2.png')}}" alt="Sponsor 2">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor3.png')}}" alt="Sponsor 3">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor4.png')}}" alt="Sponsor 4">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor5.png')}}" alt="Sponsor 5">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor6.png')}}" alt="Sponsor 6">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor7.png')}}" alt="Sponsor 7">
+            </div>
+            <div class="sponsor-slide">
+                <img src="{{asset('assets/img/sponsors/sponsor8.png')}}" alt="Sponsor 8">
+            </div>
+        </div>
+    </div>
 </section>
 
 
@@ -181,8 +142,8 @@
                 <div class="row g-4">
                     <!-- Image Column -->
                     <div class="col-md-6 wow fadeInLeft" data-wow-delay="0.3s">
-                        <div class="image-wrapper" style="position: relative; border-radius: 20px; margin-top:-4rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease;">
-                            <img src="{{asset('assets/img/about/image_minster.png')}}" 
+                        <div class="image-wrapper" style="position: relative; border-radius: 20px; margin-top:0rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease;">
+                            <img src="{{asset('assets/img/about/image_minster.webp')}}" 
                                  alt="Président de la Fédération Nationale des Industries de transformation et de valorisation des produits de la Pêche (FENIP)" 
                                  class="w-100" 
                                  style="display: block; transition: transform 0.4s ease;">
@@ -209,7 +170,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
                 <div class="picture-box position-relative" style="height: 100%;">
                     <!-- Main Image -->
-                    <div class="main-image-wrapper" style="position: relative;  border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15);">
+                    <div class="main-image-wrapper" style="position: relative; margin-top: -10rem; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15);">
                         <img src="{{asset('assets/img/about/Monsieur Mohamed Sadiki.webp')}}" 
                              alt="Ministre de l'Agriculture, de la Pêche maritime du Développement rural et des Eaux et Forêts" 
                              class="w-100" 
@@ -220,29 +181,39 @@
                     </div>
                     
                     <!-- Badge Overlay -->
-                    <div class="badge-overlay" style="position: absolute; bottom: -30px; right: -20px; background: linear-gradient(135deg, #0e8296 0%, #58c0ef 100%); border-radius: 20px; padding: 30px 40px; box-shadow: 0 10px 30px rgba(14,130,150,0.4); min-width: 250px; z-index: 3;">
-                        <div class="badge-content text-center" style="position: relative;">
-                            <!-- Decorative Element -->
-                            <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); width: 60px; height: 4px; background: rgba(255,255,255,0.3); border-radius: 2px;"></div>
-                            
-                            <h2 class="badge-number" style="color: #ffffff; font-size: 48px; font-weight: 800; margin: 0 0 10px 0; line-height: 1; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-                                +15
-                            </h2>
-                            <p class="badge-title" style="color: #ffffff; font-size: 18px; font-weight: 700; margin: 0 0 5px 0; text-transform: uppercase; letter-spacing: 1px;">
-                                {{ __('messages.great') }}
-                            </p>
-                            <p class="badge-subtitle" style="color: rgba(255,255,255,0.9); font-size: 14px; margin: 0; font-weight: 500;">
-                                {{ __('messages.CONFERENCES') }}
-                            </p>
-                            
-                            <!-- Decorative Bottom Element -->
-                            <div style="position: absolute; bottom: -15px; left: 50%; transform: translateX(-50%); width: 40px; height: 4px; background: rgba(255,255,255,0.3); border-radius: 2px;"></div>
-                        </div>
-                        
-                        <!-- Floating Particles -->
-                        <div style="position: absolute; top: 10px; right: 10px; width: 6px; height: 6px; background: rgba(255,255,255,0.6); border-radius: 50%; animation: float 3s ease-in-out infinite;"></div>
-                        <div style="position: absolute; bottom: 20px; left: 15px; width: 4px; height: 4px; background: rgba(255,255,255,0.4); border-radius: 50%; animation: float 4s ease-in-out infinite reverse;"></div>
-                    </div>
+                    <div class="badge-overlay" style="position: absolute; bottom: -9rem; right: -3rem; border-radius: 20px; padding: 30px 40px; box-shadow: 0 10px 30px rgba(14,130,150,0.4); min-width: 250px; z-index: 3; overflow: hidden;">
+    <!-- Background Image -->
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;">
+        <img src="{{asset('assets/img/about/about-img-shep2.webp')}}" 
+             alt="background" 
+             style="width: 100%; height: 100%; object-fit: cover; opacity: 0.95;">
+        <!-- Gradient Overlay pour améliorer la lisibilité -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(14,130,150,0.85) 0%, rgba(88,192,239,0.85) 100%);"></div>
+    </div>
+    
+    <div class="badge-content text-center" style="position: relative; z-index: 2;">
+        <!-- Decorative Element -->
+        <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); width: 60px; height: 4px; background: rgba(255,255,255,0.4); border-radius: 2px;"></div>
+        
+        <h2 class="badge-number" style="color: #ffffff; font-size: 48px; font-weight: 800; margin: 0 0 10px 0; line-height: 1; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
+            +15
+        </h2>
+        <p class="badge-title" style="color: #ffffff; font-size: 18px; font-weight: 700; margin: 0 0 5px 0; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+            {{ __('messages.great') }}
+        </p>
+        <p class="badge-subtitle" style="color: rgba(255,255,255,0.95); font-size: 14px; margin: 0; font-weight: 500; text-shadow: 0 1px 5px rgba(0,0,0,0.2);">
+            {{ __('messages.CONFERENCES') }}
+        </p>
+        
+        <!-- Decorative Bottom Element -->
+        <div style="position: absolute; bottom: -15px; left: 50%; transform: translateX(-50%); width: 40px; height: 4px; background: rgba(255,255,255,0.4); border-radius: 2px;"></div>
+    </div>
+    
+    <!-- Floating Particles -->
+    <div style="position: absolute; top: 10px; right: 10px; width: 6px; height: 6px; background: rgba(255,255,255,0.7); border-radius: 50%; animation: float 3s ease-in-out infinite; z-index: 3;"></div>
+    <div style="position: absolute; bottom: 20px; left: 15px; width: 4px; height: 4px; background: rgba(255,255,255,0.5); border-radius: 50%; animation: float 4s ease-in-out infinite reverse; z-index: 3;"></div>
+</div>
+
                 </div>
             </div>
         </div>
@@ -509,57 +480,132 @@
 <section class="bg-white about-layout2 space position-relative overflow-hidden">
     <div class="container">
         <div class="row gx-60 align-items-center">
+            <!-- Left Side - Images Grid -->
             <div class="col-lg-6">
-                <div class="picture-box1">
-                    <div class="img-1">
-                        <img src="{{asset('assets/img/about/des intervenants.webp')}}" alt="intervention de Monsieur le Ministre et du president de la fenip">
+                <div class="images-grid-container" style="position: relative; padding: 20px;">
+                    <!-- Main Grid -->
+                    <div class="row g-3">
+                        <!-- Image 1 - Large Top -->
+                        <div class="col-12">
+                            <div class="image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.15); transition: all 0.4s ease; height: 250px;">
+                                <img src="{{asset('assets/img/about/des intervenants_01.webp')}}" 
+                                     alt="intervention de Monsieur le Ministre et du president de la fenip" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.6) 0%, transparent 50%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Row with 2 images -->
+                        <div class="col-6">
+                            <div class="image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.15); transition: all 0.4s ease; height: 200px;">
+                                <img src="{{asset('assets/img/about/des intervenants_02.webp')}}" 
+                                     alt="intervention de Monsieur le Ministre et du president de la fenip" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.6) 0%, transparent 50%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6">
+                            <div class="image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.15); transition: all 0.4s ease; height: 200px;">
+                                <img src="{{asset('assets/img/about/des intervenants_03.webp')}}" 
+                                     alt="intervention de Monsieur le Ministre et du president de la fenip" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.6) 0%, transparent 50%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-2">
-                        <div class="position-relative">
-                            <img src="{{asset('assets/img/about/about-img-shep1.webp')}}" alt="about shep">
-                            <div class="about-content">
-                                <h2 class="shep-title">{{ __('messages.+30Key') }}</h2>
-                                <p class="shep-text">{{ __('messages.Panelists') }}</p>
+                    
+                    <!-- Floating Badge -->
+                    <div class="floating-badge" style="position: absolute; bottom: 11rem; right: 7rem; z-index: 10; border-radius: 20px; padding: 30px 45px; box-shadow: 0 15px 40px rgba(14,130,150,0.3); overflow: hidden; animation: float-badge 6s ease-in-out infinite;">
+                        <!-- Background Image -->
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;">
+                            <img src="{{asset('assets/img/about/about-img-shep1.webp')}}" 
+                                 alt="background brush" 
+                                 style="width: 100%; height: 100%; object-fit: cover; opacity: 0.95;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(14,130,150,0.9) 0%, rgba(88,192,239,0.9) 100%);"></div>
+                        </div>
+                        
+                        <!-- Content -->
+                        <div class="about-content text-center" style="position: relative; z-index: 2;">
+                            <h2 class="shep-title" style="color: #ffffff; font-size: 52px; font-weight: 900; margin: 0 0 8px 0; line-height: 1; text-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: 'Poppins', sans-serif; letter-spacing: -1px;">
+                                {{ __('messages.+30Key') }}
+                            </h2>
+                            <p class="shep-text" style="color: #ffffff; font-size: 18px; font-weight: 700; margin: 0; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+                                {{ __('messages.Panelists') }}
+                            </p>
+                        </div>
+                        
+                        <!-- Decorative circles -->
+                        <div style="position: absolute; top: 15px; right: 15px; width: 8px; height: 8px; background: rgba(255,255,255,0.6); border-radius: 50%; z-index: 3;"></div>
+                        <div style="position: absolute; bottom: 20px; left: 18px; width: 6px; height: 6px; background: rgba(255,255,255,0.5); border-radius: 50%; z-index: 3;"></div>
+                    </div>
+                    
+                    <!-- Decorative Elements -->
+                    <div style="position: absolute; top: -20px; left: -20px; width: 100px; height: 100px; border: 3px solid rgba(88,192,239,0.2); border-radius: 50%; z-index: -1;"></div>
+                    <div style="position: absolute; bottom: 60px; left: -30px; width: 60px; height: 60px; background: rgba(14,130,150,0.1); border-radius: 15px; transform: rotate(45deg); z-index: -1;"></div>
+                </div>
+            </div>
+            
+            <!-- Right Side - Content -->
+            <div class="col-lg-6">
+                <!-- Title Area - CENTERED -->
+                <div class="title-area mb-30 text-center wow fadeInUp wow-animated" data-wow-delay="0.3s">
+                    <span class="sec-subtitle" style="color: #58c0ef; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">
+                        {{ __('messages.titlepart4') }}
+                    </span>
+                    <h2 class="sec-title" style="color: #1a1a2e; font-size: 36px; font-weight: 700; margin: 15px 0 20px; line-height: 1.3;">
+                        {{ __('messages.title4') }}
+                    </h2>
+                    <div class="sec-line" style="width: 100px; height: 4px; background: linear-gradient(90deg, transparent, #58c0ef, transparent); margin: 0 auto;"></div>
+                </div>
+                
+                <!-- Text - JUSTIFIED -->
+                <p class="explore-text" style="text-align: justify; text-justify: inter-word; color: #666; font-size: 15px; line-height: 1.8; margin-bottom: 25px;">
+                    {{ __('messages.text4') }}
+                </p>
+                
+                <!-- List - Modern Grid -->
+                <div class="explore-list-modern" style="margin-bottom: 30px;">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="list-item" style="display: flex; align-items: flex-start; gap: 12px; padding: 15px; background: #f8f9fa; border-radius: 12px; border-left: 4px solid #58c0ef; transition: all 0.3s ease;">
+                                <img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon" style="width: 24px; height: 24px; flex-shrink: 0; margin-top: 2px;">
+                                <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list1') }}</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="list-item" style="display: flex; align-items: flex-start; gap: 12px; padding: 15px; background: #f8f9fa; border-radius: 12px; border-left: 4px solid #0e8296; transition: all 0.3s ease;">
+                                <img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon" style="width: 24px; height: 24px; flex-shrink: 0; margin-top: 2px;">
+                                <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list2') }}</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="list-item" style="display: flex; align-items: flex-start; gap: 12px; padding: 15px; background: #f8f9fa; border-radius: 12px; border-left: 4px solid #0e8296; transition: all 0.3s ease;">
+                                <img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon" style="width: 24px; height: 24px; flex-shrink: 0; margin-top: 2px;">
+                                <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list3') }}</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="list-item" style="display: flex; align-items: flex-start; gap: 12px; padding: 15px; background: #f8f9fa; border-radius: 12px; border-left: 4px solid #58c0ef; transition: all 0.3s ease;">
+                                <img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon" style="width: 24px; height: 24px; flex-shrink: 0; margin-top: 2px;">
+                                <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list4') }}</span>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="col-lg-6">
-                <!-- Title Area - CENTERED -->
-                <div class="title-area mb-30 text-center wow fadeInUp wow-animated" data-wow-delay="0.3s">
-                    <span class="sec-subtitle">{{ __('messages.titlepart4') }}</span>
-                    <h2 class="sec-title">{{ __('messages.title4') }}</h2>
-                    <div class="sec-line" style="margin: 0 auto;"></div>
-                </div>
-                
-                <!-- Text - JUSTIFIED -->
-                <p class="explore-text" style="text-align: justify; text-justify: inter-word;">
-                    {{ __('messages.text4') }}
-                </p>
-                
-                <!-- List - JUSTIFIED -->
-                <div class="explore-list1" style="text-align: justify;">
-                    <ul class="list-unstyled">
-                        <li><img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon">{{ __('messages.list1') }}</li>
-                        <li><img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon">{{ __('messages.list2') }}</li>
-                    </ul>
-                    <ul class="list-unstyled">
-                        <li><img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon">{{ __('messages.list3') }}</li>
-                        <li class="message_list4"><img src="{{asset('assets/img/icon/about-icon.svg')}}" alt="icon">{{ __('messages.list4') }}</li>
-                    </ul>
-                </div>
                 
                 <!-- Button - CENTERED -->
-                <div class="text-center mt-4">
-                    <a href="{{route('programme')}}" class="vs-btn">{{ __('messages.programme') }}<i class="far fa-arrow-right"></i></a>
+                <div class="text-center">
+                    <a href="{{route('programme')}}" class="vs-btn" style="background: linear-gradient(135deg, #58c0ef 0%, #0e8296 100%); border: none; padding: 15px 40px; border-radius: 10px; color: white; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(88,192,239,0.3);">
+                        {{ __('messages.programme') }}
+                        <i class="far fa-arrow-right"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </div>
     
-    <div class="shape-mockup about-shape jump-img d-xxl-block">
+    <div class="shape-mockup about-shape jump-img d-xxl-block" style="position: absolute; bottom: 0; right: 0; opacity: 0.1; z-index: 0;">
         <img src="{{asset('assets/img/explore/about-shep-4.webp')}}" alt="works shape">
     </div>
 </section>
@@ -589,7 +635,7 @@
                                 </div>
                             </div>
                             <div class="media-counter">
-                                <h2 class="media-title counter-number" data-count="100">00</h2>
+                                <h2 class="media-title counter-number" data-count="200">00</h2>
                                 <p class="media-text"> {{ __('messages.count2') }}</p>
                             </div>
                             
@@ -603,7 +649,7 @@
                                 </div>
                             </div>
                             <div class="media-counter">
-                                <h2 class="media-title counter-number" data-count="3000">00</h2>
+                                <h2 class="media-title counter-number" data-count="5000">00</h2>
                                 <p class="media-text">{{ __('messages.count3') }}</p>
                             </div>
                             
@@ -617,7 +663,7 @@
                                 </div>
                             </div>
                             <div class="media-counter">
-                                <h2 class="media-title counter-number" data-count="50">00</h2>
+                                <h2 class="media-title counter-number" data-count="60">00</h2>
                                 <p class="media-text">{{ __('messages.count4') }} </p>
                             </div>
                         </div>
@@ -630,7 +676,7 @@
                                 </div>
                             </div>
                             <div class="media-counter">
-                                <h2 class="media-title counter-number" data-count="15">00</h2>
+                                <h2 class="media-title counter-number" data-count="20">00</h2>
                                 <p class="media-text">{{ __('messages.count5') }}</p>
                             </div>
                         </div>
@@ -659,177 +705,200 @@
         </div>
 
         <!-- Swiper Slider Container -->
-        <div class="swiper stats-swiper" style="padding: 40px 0 60px;">
-            <div class="swiper-wrapper">
-                <!-- Slide 1 - First 3 Cards -->
-                <div class="swiper-slide">
-                    <div class="row g-4">
-                        <!-- Card 1 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/product3.webp')}}" alt="Exportations" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-1.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">{{ __('messages.ttt6') }}</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">{{ __('messages.ttt7') }}</p>
-                                </div>
+        <div class="swiper stats-swiper" style="padding: 40px 10px 70px;">
+            <div class="swiper-wrapper" style="align-items: stretch;">
+                <!-- Card 1 - Exportations -->
+                <div class="swiper-slide" style="height: auto;">
+                    <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                        <div class="card-image-container" style="position: relative; height: 200px; overflow: hidden; flex-shrink: 0;">
+                            <img src="{{asset('assets/img/service/product3.webp')}}" alt="Exportations" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5) 100%);"></div>
+                        </div>
+                        <div class="card-icon-wrapper" style="position: relative; height: 0;">
+                            <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 85px; height: 85px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/icon/sr-1-1.svg')}}" alt="icon" style="width: 42px; height: 42px;">
                             </div>
                         </div>
-
-                        <!-- Card 2 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/chiffre2.webp')}}" alt="Chiffre d'affaires" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-3.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">$ +24 B</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">{{ __('messages.ttt8') }}</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Card 3 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/chiffre3.png')}}" alt="12.4 millions de tonnes" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-5.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">{{ __('messages.ttt9') }}</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">{{ __('messages.ttt10') }}</p>
-                                </div>
-                            </div>
+                        <div class="card-content" style="padding: 55px 20px 30px; text-align: center; flex-grow: 1; display: flex; flex-direction: column;">
+                            <h3 style="color: #0e8296; font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; height: 60px; display: flex; align-items: center; justify-content: center;">{{ __('messages.ttt6') }}</h3>
+                            <p style="color: #666; font-size: 15px; line-height: 1.6; margin: 0; flex-grow: 1;">{{ __('messages.ttt7') }}</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Slide 2 - Next 3 Cards -->
-                <div class="swiper-slide">
-                    <div class="row g-4">
-                        <!-- Card 4 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/chiffre4.webp')}}" alt="Stats" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-6.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">{{ __('messages.ttt11') }}</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">{{ __('messages.ttt12') }}</p>
-                                </div>
+                <!-- Card 2 - $ +24 B -->
+                <div class="swiper-slide" style="height: auto;">
+                    <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                        <div class="card-image-container" style="position: relative; height: 200px; overflow: hidden; flex-shrink: 0;">
+                            <img src="{{asset('assets/img/service/chiffre2.webp')}}" alt="Chiffre d'affaires" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5) 100%);"></div>
+                        </div>
+                        <div class="card-icon-wrapper" style="position: relative; height: 0;">
+                            <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 85px; height: 85px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/icon/sr-1-3.svg')}}" alt="icon" style="width: 42px; height: 42px;">
                             </div>
                         </div>
+                        <div class="card-content" style="padding: 55px 20px 30px; text-align: center; flex-grow: 1; display: flex; flex-direction: column;">
+                            <h3 style="color: #0e8296; font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; height: 60px; display: flex; align-items: center; justify-content: center;">$ +24 B</h3>
+                            <p style="color: #666; font-size: 15px; line-height: 1.6; margin: 0; flex-grow: 1;">{{ __('messages.ttt8') }}</p>
+                        </div>
+                    </div>
+                </div>
 
-                        <!-- Card 5 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/chiffre5.webp')}}" alt="Stats" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-7.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">{{ __('messages.textchiffre1') }}</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">{{ __('messages.textchiffre2') }}</p>
-                                </div>
+                <!-- Card 3 - 12.4 millions de tonnes -->
+                <div class="swiper-slide" style="height: auto;">
+                    <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                        <div class="card-image-container" style="position: relative; height: 200px; overflow: hidden; flex-shrink: 0;">
+                            <img src="{{asset('assets/img/service/chiffre3.png')}}" alt="12.4 millions de tonnes" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5) 100%);"></div>
+                        </div>
+                        <div class="card-icon-wrapper" style="position: relative; height: 0;">
+                            <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 85px; height: 85px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/icon/sr-1-5.svg')}}" alt="icon" style="width: 42px; height: 42px;">
                             </div>
                         </div>
+                        <div class="card-content" style="padding: 55px 20px 30px; text-align: center; flex-grow: 1; display: flex; flex-direction: column;">
+                            <h3 style="color: #0e8296; font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; height: 60px; display: flex; align-items: center; justify-content: center;">{{ __('messages.ttt9') }}</h3>
+                            <p style="color: #666; font-size: 15px; line-height: 1.6; margin: 0; flex-grow: 1;">{{ __('messages.ttt10') }}</p>
+                        </div>
+                    </div>
+                </div>
 
-                        <!-- Card 6 -->
-                        <div class="col-md-4">
-                            <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
-                                <div class="card-image-container" style="position: relative; height: 180px; overflow: hidden; flex-shrink: 0;">
-                                    <img src="{{asset('assets/img/service/product3.webp')}}" alt="Stats" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
-                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);"></div>
-                                </div>
-                                <div class="card-icon-wrapper" style="position: relative; height: 0;">
-                                    <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
-                                        <img src="{{asset('assets/img/icon/sr-1-1.svg')}}" alt="icon" style="width: 40px; height: 40px;">
-                                    </div>
-                                </div>
-                                <div class="card-content" style="padding: 50px 20px 25px; text-align: center; flex-grow: 1;">
-                                    <h3 style="color: #0e8296; font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; min-height: 50px;">Autre Stat</h3>
-                                    <p style="color: #666; font-size: 14px; line-height: 1.5; margin: 0;">Description de la statistique</p>
-                                </div>
+                <!-- Card 4 -->
+                <div class="swiper-slide" style="height: auto;">
+                    <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                        <div class="card-image-container" style="position: relative; height: 200px; overflow: hidden; flex-shrink: 0;">
+                            <img src="{{asset('assets/img/service/chiffre4.webp')}}" alt="Stats" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5) 100%);"></div>
+                        </div>
+                        <div class="card-icon-wrapper" style="position: relative; height: 0;">
+                            <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 85px; height: 85px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/icon/sr-1-6.svg')}}" alt="icon" style="width: 42px; height: 42px;">
                             </div>
+                        </div>
+                        <div class="card-content" style="padding: 55px 20px 30px; text-align: center; flex-grow: 1; display: flex; flex-direction: column;">
+                            <h3 style="color: #0e8296; font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; height: 60px; display: flex; align-items: center; justify-content: center;">{{ __('messages.ttt11') }}</h3>
+                            <p style="color: #666; font-size: 15px; line-height: 1.6; margin: 0; flex-grow: 1;">{{ __('messages.ttt12') }}</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="swiper-slide" style="height: auto;">
+                    <div class="stats-card-item" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                        <div class="card-image-container" style="position: relative; height: 200px; overflow: hidden; flex-shrink: 0;">
+                            <img src="{{asset('assets/img/service/chiffre5.webp')}}" alt="Stats" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5) 100%);"></div>
+                        </div>
+                        <div class="card-icon-wrapper" style="position: relative; height: 0;">
+                            <div class="card-icon" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 85px; height: 85px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15); z-index: 3; border: 4px solid #58c0ef; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/icon/sr-1-7.svg')}}" alt="icon" style="width: 42px; height: 42px;">
+                            </div>
+                        </div>
+                        <div class="card-content" style="padding: 55px 20px 30px; text-align: center; flex-grow: 1; display: flex; flex-direction: column;">
+                            <h3 style="color: #0e8296; font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; height: 60px; display: flex; align-items: center; justify-content: center;">{{ __('messages.textchiffre1') }}</h3>
+                            <p style="color: #666; font-size: 15px; line-height: 1.6; margin: 0; flex-grow: 1;">{{ __('messages.textchiffre2') }}</p>
                         </div>
                     </div>
                 </div>
             </div>
             
-            <!-- Pagination Only -->
-            <div class="swiper-pagination" style="margin-top: 30px;"></div>
+            <!-- Pagination -->
+            <div class="swiper-pagination" style="margin-top: 40px;"></div>
         </div>
     </div>
 </section>
 
 
-    <section class="bg-white space overflow-hidden">
+<section class="bg-white space overflow-hidden">
     <div class="container">
         <div class="row gx-60 align-items-center">
             <div class="col-lg-6">
-                <div class="picture-box1">
-                    <div class="img-1">
-                        <img src="{{asset('assets/img/about/des rencontres B2B.webp')}}" alt="des rencontres B2B a propos du secteur halieutique">
+                <div class="exhibition-images-grid" style="position: relative; padding: 20px;">
+                    <!-- Main Grid Layout -->
+                    <div class="row g-3">
+                        <!-- Top Image - Full Width -->
+                        <div class="col-12">
+                            <div class="image-box" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15); height: 280px; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/about/des rencontres B2B_01.webp')}}" 
+                                     alt="des rencontres B2B a propos du secteur halieutique" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.7) 0%, transparent 60%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Bottom Two Images -->
+                        <div class="col-6">
+                            <div class="image-box" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15); height: 240px; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/about/des rencontres B2B_02.webp')}}" 
+                                     alt="des rencontres B2B a propos du secteur halieutique" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.7) 0%, transparent 60%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6">
+                            <div class="image-box" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15); height: 240px; transition: all 0.4s ease;">
+                                <img src="{{asset('assets/img/about/des rencontres B2B_03.webp')}}" 
+                                     alt="des rencontres B2B a propos du secteur halieutique" 
+                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div class="image-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(14,130,150,0.7) 0%, transparent 60%); opacity: 0; transition: opacity 0.4s ease;"></div>
+                            </div>
+                        </div>
                     </div>
+                    
+                    <!-- Decorative Elements -->
+                    <div style="position: absolute; top: -25px; left: -25px; width: 120px; height: 120px; border: 4px solid rgba(88,192,239,0.2); border-radius: 50%; z-index: -1;"></div>
+                    <div style="position: absolute; bottom: -20px; right: -20px; width: 80px; height: 80px; background: rgba(14,130,150,0.1); border-radius: 20px; transform: rotate(45deg); z-index: -1;"></div>
+                    <div style="position: absolute; top: 50%; left: -30px; width: 60px; height: 60px; background: linear-gradient(135deg, rgba(88,192,239,0.15), transparent); border-radius: 15px; transform: rotate(30deg); z-index: -1;"></div>
                 </div>
             </div>
             
             <div class="col-lg-6">
                 <!-- Title Area - CENTERED -->
                 <div class="title-area mb-30 text-center wow fadeInUp wow-animated" data-wow-delay="0.3s">
-                    <span class="sec-subtitle">{{ __('messages.titlestand') }}</span>
-                    <h2 class="sec-title">{{ __('messages.title5') }}</h2>
-                    <div class="sec-line" style="margin: 0 auto;"></div>
+                    <span class="sec-subtitle" style="color: #58c0ef; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; display: inline-block; margin-bottom: 15px;">
+                        {{ __('messages.titlestand') }}
+                    </span>
+                    <h2 class="sec-title" style="color: #1a1a2e; font-size: 36px; font-weight: 700; margin-bottom: 20px; line-height: 1.3;">
+                        {{ __('messages.title5') }}
+                    </h2>
+                    <div class="sec-line" style="width: 100px; height: 4px; background: linear-gradient(90deg, transparent, #58c0ef, transparent); margin: 0 auto;"></div>
                 </div>
                 
                 <!-- Text - JUSTIFIED -->
-                <p class="explore-text" style="text-align: justify; text-justify: inter-word;">
+                <p class="explore-text" style="text-align: justify; text-justify: inter-word; color: #666; font-size: 15px; line-height: 1.8; margin-bottom: 25px;">
                     {{ __('messages.text5') }}      
                 </p>
                 
-                <!-- List - JUSTIFIED -->
-                <div class="explore-list" style="text-align: justify;">
-                    <ul class="list-unstyled">
-                        <li>{{ __('messages.list5_1') }}</li>
-                        <li>{{ __('messages.list5_2') }}</li>
-                        <li>{{ __('messages.list5_3') }}</li>
-                        <li>{{ __('messages.list5_4') }}</li>
+                <!-- List - Modern Style -->
+                <div class="explore-list-modern" style="margin-bottom: 30px;">
+                    <ul class="list-unstyled" style="display: grid; gap: 12px;">
+                        <li style="display: flex; align-items: flex-start; gap: 12px; padding: 12px 15px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #58c0ef; transition: all 0.3s ease;">
+                            <i class="fas fa-check-circle" style="color: #58c0ef; font-size: 18px; margin-top: 2px; flex-shrink: 0;"></i>
+                            <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list5_1') }}</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start; gap: 12px; padding: 12px 15px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #0e8296; transition: all 0.3s ease;">
+                            <i class="fas fa-check-circle" style="color: #0e8296; font-size: 18px; margin-top: 2px; flex-shrink: 0;"></i>
+                            <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list5_2') }}</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start; gap: 12px; padding: 12px 15px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #58c0ef; transition: all 0.3s ease;">
+                            <i class="fas fa-check-circle" style="color: #58c0ef; font-size: 18px; margin-top: 2px; flex-shrink: 0;"></i>
+                            <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list5_3') }}</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start; gap: 12px; padding: 12px 15px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #0e8296; transition: all 0.3s ease;">
+                            <i class="fas fa-check-circle" style="color: #0e8296; font-size: 18px; margin-top: 2px; flex-shrink: 0;"></i>
+                            <span style="color: #1a1a2e; font-size: 14px; font-weight: 500; line-height: 1.6;">{{ __('messages.list5_4') }}</span>
+                        </li>
                     </ul>
                 </div>
                 
                 <!-- Button - CENTERED -->
-                <div class="text-center mt-4">
-                    <a href="{{route('exibiteur')}}" class="vs-btn">{{ __('messages.exhibit') }}<i class="far fa-arrow-right"></i></a>
+                <div class="text-center">
+                    <a href="{{route('exibiteur')}}" class="vs-btn" style="background: linear-gradient(135deg, #58c0ef 0%, #0e8296 100%); border: none; padding: 15px 40px; border-radius: 10px; color: white; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(88,192,239,0.3);">
+                        {{ __('messages.exhibit') }}
+                        <i class="far fa-arrow-right"></i>
+                    </a>
                 </div>
             </div>
         </div>
@@ -837,78 +906,6 @@
 </section>
 
    
-    <section class="newsletter-section py-5" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); position: relative; overflow: hidden;">
-    <!-- Animated Background Elements -->
-    <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(197,151,100,0.1) 1px, transparent 1px); background-size: 50px 50px; animation: moveBackground 20s linear infinite;"></div>
-    
-    <div class="container position-relative" style="z-index: 2;">
-        <div class="newsletter-wrapper" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border-radius: 20px; padding: 40px; border: 1px solid rgba(197,151,100,0.2); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);">
-            <div class="row align-items-center g-4">
-                <!-- Left Side - Icon & Text -->
-                <div class="col-lg-5">
-                    <div class="d-flex align-items-center gap-3">
-                        <!-- Animated Icon -->
-                        <div class="newsletter-icon" style="flex-shrink: 0;">
-                            <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #084298 0%, #2196f3 100%); border-radius: 15px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(197,151,100,0.3); animation: pulse 2s ease-in-out infinite;">
-                                <svg width="35" height="35" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M22 6L12 13L2 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </div>
-                        </div>
-                        
-                        <!-- Text Content -->
-                        <div>
-                            <p class="newsletter-subtitle mb-2" style="color: #2196f3; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin: 0;">
-                                {{ __('messages.Newsletter') }}
-                            </p>
-                            <h2 class="newsletter-title mb-0" style="color: #ffffff; font-size: 28px; font-weight: 700; line-height: 1.2;">
-                                {{ __('messages.GetRegularUpdate') }}
-                            </h2>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Right Side - Form -->
-                <div class="col-lg-7">
-                    <form action="{{route('newsletter')}}" method="POST" class="newsletter-form">
-                        @csrf
-                        <div class="row g-3 align-items-center">
-                            <div class="col-md-8">
-                                <div class="input-wrapper" style="position: relative;">
-                                    <input 
-                                        type="email" 
-                                        name="newsletter" 
-                                        placeholder="Enter your email address...." 
-                                        required
-                                        style="width: 15rem; height: auto; padding: 16px 20px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(197,151,100,0.3); border-radius: 12px; color: #ffffff; font-size: 15px; transition: all 0.3s ease;"
-                                        onfocus="this.style.background='rgba(255, 255, 255, 0.15)'; this.style.borderColor='#c59764';"
-                                        onblur="this.style.background='rgba(255, 255, 255, 0.1)'; this.style.borderColor='rgba(197,151,100,0.3)';"
-                                    >
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <button 
-                                    type="submit" 
-                                    class="subscribe-btn w-100"
-                                    style="padding: 16px 32px; width: auto !important; background: linear-gradient(135deg, #084298 0%, #0dcaf0 100%); border: none; border-radius: 12px; color: #ffffffff; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(197,151,100,0.3);"
-                                    onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(197,151,100,0.4)';"
-                                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(197,151,100,0.3)';"
-                                >
-                                    {{ __('messages.Subscribe') }}
-                                </button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Decorative Elements -->
-    <div style="position: absolute; top: 20px; right: 20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(197,151,100,0.2) 0%, transparent 70%); border-radius: 50%; animation: float 6s ease-in-out infinite;"></div>
-    <div style="position: absolute; bottom: 30px; left: 30px; width: 80px; height: 80px; background: radial-gradient(circle, rgba(197,151,100,0.15) 0%, transparent 70%); border-radius: 50%; animation: float 8s ease-in-out infinite reverse;"></div>
-</section>
 
 <section class="participation-section bg-white space overflow-hidden mt-5">
     <div class="container">
@@ -1259,11 +1256,11 @@
     </section> 
 
     
-    <section class=" space service-layout3 overflow-hidden position-relative">
+<section class="space service-layout3 overflow-hidden position-relative">
     <div class="container">
         <div class="title-area text-center wow fadeInUp wow-animated" data-wow-delay="0.3s">
-            <span class="sec-subtitle">{{ __('messages.ttt3') }}</</span>
-            <h2 class="sec-title">{{ __('messages.ttt4') }}</</h2>
+            <span class="sec-subtitle">{{ __('messages.ttt3') }}</span>
+            <h2 class="sec-title">{{ __('messages.ttt4') }}</h2>
             <div class="sec-line"></div>
         </div>
         <div class="row vs-carousel" data-slide-show="4" data-lg-slide-show="3"
@@ -1271,310 +1268,165 @@
             data-lg-center-mode="true" data-md-center-mode="true" data-sm-center-mode="true"
             data-xs-center-mode="true" data-arrows="true" data-dots="false">
             
-            <div class="col-4">
+            <div class="col-auto">
                 <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video1.mp4')}}" type="video/mp4">
-                    </video>
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_1.png')}}" alt="Seafood 4 Africa Opening">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_1.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_1.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Opening Ceremony') }}</h3>
+                        <p class="video-description">Seafood 4 Africa 2024</p>
+                    </div>
                 </div>
             </div>
 
             <div class="col-auto">
                 <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video2.mp4')}}" type="video/mp4">
-                    </video>
-                </div>
-            </div>
-            <div class="col-auto">
-                <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video3.mp4')}}" type="video/mp4">
-                    </video>
-                </div>
-            </div>
-            <div class="col-auto">
-                <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video4.mp4')}}" type="video/mp4">
-                    </video>
-                </div>
-            </div>
-            <div class="col-auto">
-                <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video5.mp4')}}" type="video/mp4">
-                    </video>
-                </div>
-            </div>
-            <div class="col-auto">
-                <div class="service-style3">
-                    <video class="service-video" controls>
-                        <source src="{{asset('assets/video/video6.mp4')}}" type="video/mp4">
-                    </video>
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_2.png')}}" alt="Conference Highlights">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_2.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_2.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Conference Highlights') }}</h3>
+                        <p class="video-description">Key moments from the event</p>
+                    </div>
                 </div>
             </div>
 
+            <div class="col-auto">
+                <div class="service-style3">
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_3.png')}}" alt="Industry Leaders">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_3.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_3.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Industry Leaders Panel') }}</h3>
+                        <p class="video-description">Expert discussions</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-auto">
+                <div class="service-style3">
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_4.png')}}" alt="Dakhla Forum">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_4.png')}}">
+                            <source src="{{asset('assets/video/الداخلة.. انطلاق فعاليات منتدى _Seafood_4_Africa 2024_4.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Dakhla Forum Launch') }}</h3>
+                        <p class="video-description">انطلاق الفعاليات</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-auto">
+                <div class="service-style3">
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_5.png')}}" alt="Exhibition Tour">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_5.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_5.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Exhibition Tour') }}</h3>
+                        <p class="video-description">Discover the stands</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-auto">
+                <div class="service-style3">
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_6.png')}}" alt="Networking Sessions">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_6.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_6.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Networking Sessions') }}</h3>
+                        <p class="video-description">Business connections</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-auto">
+                <div class="service-style3">
+                    <div class="video-wrapper">
+                        <div class="video-thumbnail">
+                            <img src="{{asset('assets/video/Seafood_4_Africa 2024_7.png')}}" alt="Closing Ceremony">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <video class="service-video" preload="metadata" poster="{{asset('assets/video/Seafood_4_Africa 2024_7.png')}}">
+                            <source src="{{asset('assets/video/Seafood_4_Africa 2024_7.mp4')}}" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">{{ __('Closing Ceremony') }}</h3>
+                        <p class="video-description">Event wrap-up</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-overlay"></div>
+        <div class="video-modal-content">
+            <button class="video-modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-modal-player">
+                <video id="modalVideo" controls>
+                    <source src="" type="video/mp4">
+                </video>
+            </div>
         </div>
     </div>
 </section>
 <!-- Swiper JS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const data = [
-        { percentage: 17, color: '#19458b', label: '{{ __("messages.ex1") }}' },
-        { percentage: 6, color: '#008f68', label: '{{ __("messages.ex2") }}' },
-        { percentage: 4, color: '#7d539d', label: '{{ __("messages.ex3") }}' },
-        { percentage: 8, color: '#8cb3dc', label: '{{ __("messages.ex4") }}' },
-        { percentage: 14, color: '#58c0ef', label: '{{ __("messages.ex5") }}' },
-        { percentage: 12, color: '#0e8296', label: '{{ __("messages.ex6") }}' },
-        { percentage: 4, color: '#537fc0', label: '{{ __("messages.ex7") }}' },
-        { percentage: 10, color: '#6a84ac', label: '{{ __("messages.ex8") }}' },
-        { percentage: 7, color: '#9c96c9', label: '{{ __("messages.ex9") }}' },
-        { percentage: 10, color: '#364a9a', label: '{{ __("messages.ex10") }}' },
-        { percentage: 8, color: '#8cb3dc', label: '{{ __("messages.ex11") }}' }
-    ];
-    
-    const svg = document.getElementById('pieChart');
-    const centerPercentage = document.querySelector('.percentage-value');
-    const centerLabel = document.getElementById('centerLabel');
-    const participantItems = document.querySelectorAll('.participant-item');
-    
-    let currentAngle = 0;
-    const radius = 150;
-    const centerX = 200;
-    const centerY = 200;
-    
-    // Create pie chart segments
-    data.forEach((item, index) => {
-        const angle = (item.percentage / 100) * 360;
-        const path = createSegment(centerX, centerY, radius, currentAngle, currentAngle + angle, item.color, index);
-        svg.appendChild(path);
-        currentAngle += angle;
-    });
-    
-    function createSegment(cx, cy, r, startAngle, endAngle, color, index) {
-        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-        
-        const start = polarToCartesian(cx, cy, r, endAngle);
-        const end = polarToCartesian(cx, cy, r, startAngle);
-        const largeArcFlag = endAngle - startAngle <= 180 ? '0' : '1';
-        
-        const d = [
-            'M', cx, cy,
-            'L', start.x, start.y,
-            'A', r, r, 0, largeArcFlag, 0, end.x, end.y,
-            'Z'
-        ].join(' ');
-        
-        path.setAttribute('d', d);
-        path.setAttribute('fill', color);
-        path.setAttribute('stroke', 'white');
-        path.setAttribute('stroke-width', '2');
-        path.setAttribute('data-index', index);
-        path.style.cursor = 'pointer';
-        path.style.transition = 'all 0.3s ease';
-        path.style.transformOrigin = `${cx}px ${cy}px`;
-        
-        // Hover effect on segment
-        path.addEventListener('mouseenter', function() {
-            this.style.opacity = '0.8';
-            this.style.transform = 'scale(1.05)';
-            highlightItem(index);
-        });
-        
-        path.addEventListener('mouseleave', function() {
-            this.style.opacity = '1';
-            this.style.transform = 'scale(1)';
-            resetHighlight();
-        });
-        
-        path.addEventListener('click', function() {
-            highlightItem(index);
-        });
-        
-        return path;
-    }
-    
-    function polarToCartesian(cx, cy, r, angle) {
-        const angleInRadians = (angle - 90) * Math.PI / 180;
-        return {
-            x: cx + (r * Math.cos(angleInRadians)),
-            y: cy + (r * Math.sin(angleInRadians))
-        };
-    }
-    
-    function highlightItem(index) {
-        participantItems.forEach((item, i) => {
-            if (i === index) {
-                item.classList.add('active');
-                centerPercentage.textContent = data[index].percentage;
-                centerLabel.textContent = data[index].label;
-            } else {
-                item.classList.remove('active');
-            }
-        });
-    }
-    
-    function resetHighlight() {
-        participantItems.forEach(item => item.classList.remove('active'));
-        centerPercentage.textContent = '100';
-        centerLabel.textContent = 'Participants';
-    }
-    
-    // Add click events to list items
-    participantItems.forEach((item, index) => {
-        item.addEventListener('click', function() {
-            highlightItem(index);
-            
-            // Highlight corresponding pie segment
-            const segments = svg.querySelectorAll('path');
-            segments.forEach((seg, i) => {
-                if (i === index) {
-                    seg.style.opacity = '0.8';
-                    seg.style.transform = 'scale(1.05)';
-                } else {
-                    seg.style.opacity = '1';
-                    seg.style.transform = 'scale(1)';
-                }
-            });
-        });
-    });
-});
 
-
-// Optional: Add hover effect to main image
-document.addEventListener('DOMContentLoaded', function() {
-    const imageWrapper = document.querySelector('.image-wrapper');
-    if (imageWrapper) {
-        imageWrapper.addEventListener('mouseenter', function() {
-            this.style.boxShadow = '0 20px 50px rgba(0,0,0,0.2)';
-        });
-        
-        imageWrapper.addEventListener('mouseleave', function() {
-            this.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-        });
-    }
-});
-
-// hero_video
-
-document.addEventListener('DOMContentLoaded', function() {
-    const video = document.getElementById('heroVideo');
-    const toggleBtn = document.getElementById('videoToggle');
-    const playIcon = document.getElementById('playIcon');
-    const pauseIcon = document.getElementById('pauseIcon');
-    
-    // Video Control Toggle
-    if (toggleBtn && video) {
-        toggleBtn.addEventListener('click', function() {
-            if (video.paused) {
-                video.play();
-                playIcon.style.display = 'none';
-                pauseIcon.style.display = 'block';
-            } else {
-                video.pause();
-                playIcon.style.display = 'block';
-                pauseIcon.style.display = 'none';
-            }
-        });
-    }
-    
-    // Smooth Scroll for Scroll Indicator
-    const scrollIndicator = document.querySelector('.scroll-indicator');
-    if (scrollIndicator) {
-        scrollIndicator.addEventListener('click', function() {
-            window.scrollTo({
-                top: window.innerHeight,
-                behavior: 'smooth'
-            });
-        });
-    }
-    
-    // Pause video when out of viewport (performance optimization)
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting && video) {
-                video.pause();
-            } else if (entry.isIntersecting && video) {
-                video.play();
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    if (video) {
-        observer.observe(video);
-    }
-});
-    const video = document.getElementById('heroVideo');
-    const toggleBtn = document.getElementById('videoToggle');
-    const playIcon = document.getElementById('playIcon');
-    const pauseIcon = document.getElementById('pauseIcon');
-    
-    // Video Control Toggle
-    if (toggleBtn && video) {
-        toggleBtn.addEventListener('click', function() {
-            if (video.paused) {
-                video.play();
-                playIcon.style.display = 'none';
-                pauseIcon.style.display = 'block';
-            } else {
-                video.pause();
-                playIcon.style.display = 'block';
-                pauseIcon.style.display = 'none';
-            }
-        });
-    }
-    
-    // Smooth Scroll for Scroll Indicator
-    const scrollIndicator = document.querySelector('.scroll-indicator');
-    if (scrollIndicator) {
-        scrollIndicator.addEventListener('click', function() {
-            window.scrollTo({
-                top: window.innerHeight,
-                behavior: 'smooth'
-            });
-        });
-    }
-    
-    // Pause video when out of viewport (performance optimization)
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting && video) {
-                video.pause();
-            } else if (entry.isIntersecting && video) {
-                video.play();
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    if (video) {
-        observer.observe(video);
-    }
-
-    // Initialize Swiper
-document.addEventListener('DOMContentLoaded', function() {
-    const statsSwiper = new Swiper('.stats-swiper', {
-        slidesPerView: 1,
-        spaceBetween: 30,
-        loop: true,
-        autoplay: {
-            delay: 4000,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: true,
-        },
-        speed: 800,
-        pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-        },
-    });
-});
-
-</script>
-    
-  
-
-@endsection
+@endsection 

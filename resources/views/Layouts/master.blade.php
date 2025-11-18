@@ -69,88 +69,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 @yield('content')
 @include('Parcial.footer')
 
-<!-- WhatsApp Button and Circular Menu -->
-<div id="whatsapp-container">
-    <!-- Circular WhatsApp Button -->
-    <a href="{{route('visiteur')}}" class="whatsapp-button ">visit<i class="fas fa-arrow-up"></i></a>
-    
-    <!-- Always Visible Circular Participation Button -->
-    <a href="{{route('exibiteur')}}" class="participation-button">Exibit<i class="fas fa-arrow-down"></i> </a>
-</div>
-
-<style>
-   
-    .whatsapp-button {
-        display: inline-block;
-        width: 85px;
-        height: 80px;
-        background-color:gray; 
-        color: #fff; 
-        text-decoration: none;
-        border-radius: 50%;
-        text-align: center;
-        line-height: 80px; 
-        font-size: 14px;
-        font-weight: bold;
-        position: fixed;
-        bottom: 20px;
-        right: 10px;
-        box-shadow: 0 0 15px rgba(0, 255, 0, 0.8), 0 0 30px rgba(0, 255, 0, 0.6); 
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        z-index: 1000;
-        animation: glow 1.5s infinite alternate, shake 0.5s infinite ease-in-out; 
-    }
-
-    .whatsapp-button:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 0 25px rgba(0, 255, 0, 1), 0 0 50px rgba(0, 255, 0, 0.8); 
-    }
-
-   
-    .participation-button {
-        display: inline-block;
-        width: 85px;
-        height: 80px;
-        padding-left: 3px;
-        background-color: #0F6BAC;
-        color: #fff;
-        text-decoration: none;
-        border-radius: 50%;
-        text-align: center;
-        line-height: 80px;
-        font-size: 14px;
-        font-weight: bold;
-        position: fixed;
-        transform: translateY(-10px);
-        bottom: 100px;
-        right: 10px; /* Adjust position as needed */
-        box-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 0 0 30px rgba(255, 255, 255, 0.6); 
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        z-index: 1000;
-        animation: glow 1.5s infinite alternate, shake 0.5s infinite ease-in-out;
-    }
-
-    .participation-button:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 0 25px rgba(255, 255, 255, 1), 0 0 50px rgba(255, 255, 255, 0.8); 
-    }
-
-    /* White glow effect */
-    @keyframes glow {
-        0% {
-            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 255, 255, 0.5);
-        }
-        100% {
-            box-shadow: 0 0 20px rgba(255, 255, 255, 1), 0 0 40px rgba(255, 255, 255, 1);
-        }
-    }
-
-    /* Shake effect to simulate vibration */
-
-</style>
-
-
-
 
    <!--==============================
         All Js File
@@ -206,6 +124,8 @@ $(document).ready(function() {
     <script src="{{asset('assets/js/imagesloaded.pkgd.min.js')}}"></script>
     <!-- Main Js File -->
     <script src="{{asset('assets/js/main.js')}}"></script>
+
+    <script src="{{asset('assets/js/app.js')}}"></script>
 
 
 
